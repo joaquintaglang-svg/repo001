@@ -1,0 +1,2 @@
+conjunto: lista de elementos de cualquier mnaturaleza
+error m no mnaturaleza naturaleza
